@@ -25,6 +25,8 @@ Challenge: Express the link:https://docs.evolveum.com/midpoint/midprivacy/phases
 . schema.org provides the ability to declare namespaces.
 . See if the rest of the Axiom specification can be expressed in simple JSON
 
+.
+
 - - -
 
 ==== The Axiom Schema Language
