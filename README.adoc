@@ -43,6 +43,8 @@ link:https://docs.evolveum.com/midpoint/midprivacy/phases/01-data-provenance-pro
 
 link:https://docs.evolveum.com/midpoint/midprivacy/phases/01-data-provenance-prototype/axiom/[Axiom Draft V0.1]
 
+link:https://docs.evolveum.com/midpoint/midprivacy/phases/01-data-provenance-prototype/existing-languages-analysis/[Existing Schema Language Analysis]
+
 ConnID 2.0 Notes <= Toward a next generation connector framework
 
 Midpoint user list as a place to start
