@@ -58,5 +58,27 @@ https://docs.evolveum.com/midpoint/midprivacy/  <= midPrivacy Project: Develop
 
 https://docs.evolveum.com/midpoint/midprivacy/phases/01-data-provenance-prototype/  <= Data Provenance Prototype: First work package in midPrivacy Project: To improve transparency and accountability of personal data processing.
 
-
+JSON-LD Example
+```
+<script type='application/ld+json'> 
+{
+  "@context": "http://www.schema.org",
+  "@type": "person",
+  "name": "Brian Anderson",
+  "jobTitle": "IAM Technologist",
+  "url": "https://foo.edu/~banderson",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2020 Ginko Ave",
+    "addressLocality": "Nutown",
+    "addressRegion": "New Florida",
+    "postalCode": "94453",
+    "addressCountry": "US"
+  },
+  "email": "banderson@gmail.com",
+  "telephone": "+1 608 467-6846",
+  "birthDate": "1997-03-10"
+}
+ </script>
+ ```
 
