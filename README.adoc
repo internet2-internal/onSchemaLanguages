@@ -1,7 +1,7 @@
-# onSchemaLanguages
+= onSchemaLanguages
 Collection of material relating to schema languages, their selection and use
 
-= Internet2 Trust and Identity Schema
+=== Internet2 Trust and Identity Schema
 
 :Email:     hazelton@internet2.edu
 :Date:      2020-05-05
@@ -20,7 +20,7 @@ Editor: {Editor}, {Email}
 
 ==== Quick Thoughts
 
-Challenge: Express the link;https://docs.evolveum.com/midpoint/midprivacy/phases/01-data-provenance-prototype/axiom/[Axiom Design Draft] using schema.org vocabularies and JSON
+Challenge: Express the link:https://docs.evolveum.com/midpoint/midprivacy/phases/01-data-provenance-prototype/axiom/[Axiom Design Draft] using schema.org vocabularies and JSON.
 
 ==== The Axiom Schema Language
 
