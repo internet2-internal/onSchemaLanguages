@@ -1,4 +1,4 @@
-= onSchemaLanguages
+= On Schema Languages
 Collection of material relating to schema languages, their selection and use
 
 === Internet2 Trust and Identity Schema
