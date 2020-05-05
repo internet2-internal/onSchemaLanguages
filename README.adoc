@@ -30,6 +30,8 @@ link:https://github.com/schemaorg/schemaorg[Schema.org] uses Web standards such 
 ====
 * See if the rest of the Axiom specification can be expressed in simple JSON
 
+* See if the shortcomings of other schema languages can be overcome with this approach
+
 
 - - -
 
@@ -39,7 +41,7 @@ link:https://github.com/schemaorg/schemaorg[Schema.org] uses Web standards such 
 
 Axiom Design Notes link:https://docs.evolveum.com/midpoint/midprivacy/phases/01-data-provenance-prototype/axiom-notes/[(wiki page)]
 
-Axiom Draft V0.1
+link:https://docs.evolveum.com/midpoint/midprivacy/phases/01-data-provenance-prototype/axiom/[Axiom Draft V0.1]
 
 ConnID 2.0 Notes <= Toward a next generation connector framework
 
