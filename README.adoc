@@ -22,7 +22,7 @@ Editor: {Editor}, {Email}
 
 “Axiom is a [proposed] data modeling language used to model data and metadata for Prism and the midPrivacy project, with the intention to replace XSD as the go-to modeling language for Prism.”
 
-Axiom Design Notes link:https://docs.evolveum.com/midpoint/midprivacy/phases/01-data-provenance-prototype/axiom-notes/ 
+Axiom Design Notes link:https://docs.evolveum.com/midpoint/midprivacy/phases/01-data-provenance-prototype/axiom-notes/[(pdf)]
 
 Axiom Draft V0.1
 
