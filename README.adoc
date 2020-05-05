@@ -58,7 +58,7 @@ https://docs.evolveum.com/midpoint/midprivacy/  <= midPrivacy Project: Develop
 
 https://docs.evolveum.com/midpoint/midprivacy/phases/01-data-provenance-prototype/  <= Data Provenance Prototype: First work package in midPrivacy Project: To improve transparency and accountability of personal data processing.
 
-JSON-LD Example
+JSON-LD Example:
 ```
 <script type='application/ld+json'> 
 {
