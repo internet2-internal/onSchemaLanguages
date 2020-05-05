@@ -18,6 +18,10 @@ Self-link: {SelfLink} +
 Editor: {Editor}, {Email}
 ====
 
+==== Quick Thoughts
+
+Challenge: Express the link;https://docs.evolveum.com/midpoint/midprivacy/phases/01-data-provenance-prototype/axiom/[Axiom Design Draft] using schema.org vocabularies and JSON
+
 ==== The Axiom Schema Language
 
 “Axiom is a [proposed] data modeling language used to model data and metadata for Prism and the midPrivacy project, with the intention to replace XSD as the go-to modeling language for Prism.”
