@@ -32,7 +32,6 @@ Challenge: Express the link:https://docs.evolveum.com/midpoint/midprivacy/phases
 
 ==== JSON-LD Example:
 ```
-<script type='application/ld+json'> 
 {
   "@context": "http://id.internet2.edu/schema",
   "@type": "person",
@@ -51,7 +50,6 @@ Challenge: Express the link:https://docs.evolveum.com/midpoint/midprivacy/phases
   "telephone": "+1 608 467-6846",
   "birthDate": "1997-03-10"
 }
- </script>
 ```
 ==== References and Links
 
