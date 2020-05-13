@@ -34,7 +34,7 @@ Challenge: Express the link:https://docs.evolveum.com/midpoint/midprivacy/phases
 ```
 <script type='application/ld+json'> 
 {
-  "@context": "http://www.schema.org",
+  "@context": "http://id.internet2.edu/schema",
   "@type": "person",
   "name": "Brian Anderson",
   "jobTitle": "IAM Technologist",
