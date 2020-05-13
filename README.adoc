@@ -54,7 +54,7 @@ Challenge: Express the link:https://docs.evolveum.com/midpoint/midprivacy/phases
 ==== References and Links
 
 https://dzone.com/articles/json-ld-building-meaningful-data-apis-via-codeship <= Why JSON-LD, An Introduction +
-https://github.com/digitalbazaar/jsonld.js/ <= JSON-LD Library (Note: Any JSON tool will recognize JSON-LD as valid JSON) +
+https://github.com/digitalbazaar/jsonld.js/ <= JSON-LD Library; Any JSON tool will recognize JSON-LD as valid +
 https://github.com/digitalbazaar/jsonld-cli <= CLI version of the JSON API +
 
 
