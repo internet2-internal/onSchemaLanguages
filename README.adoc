@@ -53,6 +53,11 @@ Challenge: Express the link:https://docs.evolveum.com/midpoint/midprivacy/phases
 }
  </script>
 ```
+==== References and Links
+
+https://github.com/digitalbazaar/jsonld.js/ <= JSON-LD Library (Note: Any JSON tool will recognize JSON-LD as valid JSON) +
+https://github.com/digitalbazaar/jsonld-cli <= CLI version of the JSON API +
+
 
 - - -
 
