@@ -30,7 +30,7 @@ Challenge: Express the link:https://docs.evolveum.com/midpoint/midprivacy/phases
 
 * Midpoint user list as a place to start the discussion once this document is shareable
 
-=== JSON-LD Example:
+==== JSON-LD Example:
 ```
 <script type='application/ld+json'> 
 {
