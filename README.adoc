@@ -20,9 +20,9 @@ Editor: {Editor}, {Email}
 
 ==== Quick Thoughts
 
-Challenge: Express the link:https://docs.evolveum.com/midpoint/midprivacy/phases/01-data-provenance-prototype/axiom/[Axiom Design Draft] using schema.org vocabularies and JSON-LD.
+Challenge: Express the link:https://docs.evolveum.com/midpoint/midprivacy/phases/01-data-provenance-prototype/axiom/[Axiom Design Draft] using currently available schema languages.
 
-* json-ld provides the ability to declare namespaces.
+* json-ld provides the ability to declare and use multiple namespaces.
 
 [NOTE]
 ====
