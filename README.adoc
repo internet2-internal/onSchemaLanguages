@@ -27,7 +27,7 @@ _2020-05-27 11:12 Revised workflow from ontology to json-ld_
 ** Could this be the native Axiom representation?
 * Save to RDF(a) (trivial re-representation, "save as")
 * Re-express RDF as JSON-LD (From RDF to JSON-LD, https://w3c.github.io/json-ld-api/tests/fromRdf-manifest.html)
-* Optionally map OWL to Neo4j graph representation (lots of tools, e.g. link:https://medium.com/neo4j/importing-rdfs-owl-ontologies-into-neo4j-23e4e28ebbad[neosemantics])
+* Optionally map OWL to Neo4j graph representation (lots of tools, e.g. link:https://github.com/neo4j-labs/neosemantics[neosemantics])
 
 .
 
