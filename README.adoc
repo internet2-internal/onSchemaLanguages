@@ -29,6 +29,8 @@ _2020-05-27 11:12 Revised workflow from ontology to json-ld_
 * Re-express RDF as JSON-LD (From RDF to JSON-LD, https://w3c.github.io/json-ld-api/tests/fromRdf-manifest.html)
 * Optionally map OWL to Neo4j graph representation (lots of tools)
 
+.
+
 - - -
 _2020-05-26 22:18 Axiom constructs to OWL entities and properties_
 
