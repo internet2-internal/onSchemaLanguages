@@ -18,9 +18,8 @@ Self-link: {SelfLink} +
 Editor: {Editor}, {Email}
 ====
 
-==== schema.adoc
-
 - - -
+==== schema.adoc
 _2020-05-27 11:12 Revised workflow from ontology to json-ld_
 
 * Start w OWL for ontology / information model drafting
