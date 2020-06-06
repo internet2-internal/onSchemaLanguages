@@ -4,8 +4,8 @@ Collection of material relating to schema languages, their selection and use
 === Internet2 Trust and Identity Schema
 
 :Email:     hazelton@internet2.edu
-:Date:      2020-06-04
-:Revision:  03
+:Date:      2020-06-05
+:Revision:  04
 :SelfLink:  https://github.internet2.edu/api-schema/onSchemaLanguages
 :Editor:    Keith Hazelton
 :Email:     hazelton@internet2.edu
@@ -26,6 +26,19 @@ link:https://github.internet2.edu/api-schema/person[Person Schema]
 
 - - -
 ==== schema.adoc
+
+- - -
+_2020-06-05 10:21 Success: Defined workflow from Protégé OWL to JSON-LD_
+
+Define Person, Attribute and properties in Protégé OWL.
+
+Protégé OWL 5.5 has a Save As / json-ld option 
+
+Copy contents of json-ld representation of ontology
+
+Paste into link:https://json-ld.org/playground/[JSON-LD Playground]
+
+- - -
 _2020-05-27 11:12 Revised proposal for workflow from ontology to json-ld_
 
 * Start w OWL for ontology / information model drafting
