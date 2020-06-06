@@ -28,7 +28,7 @@ link:https://github.internet2.edu/api-schema/person[Person Schema]
 ==== schema.adoc
 
 - - -
-_2020-06-05 10:21 Success: Defined workflow from Protégé OWL to JSON-LD_
+_2020-06-05 10:21 Success: Defined workflow from Protégé OWL Ontology to JSON-LD representation_
 
 Define Person, Attribute and properties in Protégé OWL.
 
@@ -37,6 +37,8 @@ Protégé OWL 5.5 has a Save As / json-ld option
 Copy contents of json-ld representation of ontology
 
 Paste into link:https://json-ld.org/playground/[JSON-LD Playground]
+
+
 
 - - -
 _2020-05-27 11:12 Revised proposal for workflow from ontology to json-ld_
