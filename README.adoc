@@ -4,7 +4,7 @@ Collection of material relating to schema languages, their selection and use
 === Internet2 Trust and Identity Schema
 
 :Email:     hazelton@internet2.edu
-:Date:      2020-06-05
+:Date:      2020-06-06
 :Revision:  04
 :SelfLink:  https://github.internet2.edu/api-schema/onSchemaLanguages
 :Editor:    Keith Hazelton
