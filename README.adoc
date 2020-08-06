@@ -12,8 +12,7 @@ Collection of material relating to schema languages, their selection and use
 
 [INFO]
 ====
-Revision: {Revision} +
-{Date} +
+Revision: {Revision}, ({Date}) +
 Self-link: {SelfLink} +
 Editor: {Editor}, {Email}
 ====
