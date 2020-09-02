@@ -18,7 +18,7 @@ Editor: {Editor}, {Email}
 ====
 
 - - -
-_2020-09-02 12:46 JSON, YAML, XML, APIs linters, converters, and document validators_
+_2020-09-02 12:46 JSON, YAML, XML, APIs linters, converters, validators, documenters, code generators_
 
 https://codebeautify.org/jsonvalidator <= multi-tool, well done +
 https://editor.swagger.io/ +
