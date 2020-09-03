@@ -30,7 +30,7 @@ https://github.com/OpenAPITools/openapi-generator <= generate code from OpenAPI 
 ==== Person schema
 _2020-06-03 15:06_
 
-link:https://github.internet2.edu/api-schema/person[Person Schema]
+link:https://github.internet2.edu/internet2/person[Person Schema]
 
 - - -
 ==== schema.adoc
